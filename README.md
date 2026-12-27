@@ -103,9 +103,9 @@ nnUNetv2_plan_and_preprocess -d 1 -pl OctreeExperimentPlanner \
 
 ### 4. Train
 
-> **Reproducibility statement**
+> **Reproducibility Note**
 >
-> This release provides a shared reference training schedule for both models. The paper reports different training durations for OcTreeMamba_Bot and OcTreeMamba_Enc. The reference schedule has not been validated against the reported results.
+> This repository provides the official implementation of OcTreeMamba, along with reference training configurations for both model variants. The released configurations may differ from the exact experimental settings used in the paper, including training schedules and dataset-specific hyperparameters. Consequently, reproduced results may vary from those reported in the paper.
 
 **Learnable_Octree_bottleneck_2x — bottleneck only**
 
