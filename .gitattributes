@@ -1,0 +1,8 @@
+.agents export-ignore
+.codex export-ignore
+.claude export-ignore
+.cursor export-ignore
+.env export-ignore
+.env.* export-ignore
+private export-ignore
+local_notes export-ignore

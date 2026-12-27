@@ -1,0 +1,55 @@
+# Local tooling and private notes
+.agents/
+.codex/
+.claude/
+.cursor/
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+private/
+local_notes/
+
+# Generated Python and packaging files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+.venv/
+venv/
+
+# Training data, predictions, checkpoints, and experiment logs
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+data/
+datasets/
+results/
+checkpoints/
+predictions/
+logs/
+runs/
+wandb/
+*.pth
+*.pt
+*.ckpt
+*.npz
+*.npy
+*.nii
+*.nii.gz
+*.dcm
+*.log
+events.out.tfevents.*
+
+# Editor and operating-system artifacts
+*.bak
+*.orig
+*.rej
+*~
+.DS_Store
+Thumbs.db
+
