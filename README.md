@@ -11,6 +11,7 @@ Kaixiang Mai · Jiaqi Yu · Yuzhu Ji · Yiqun Zhang · Haijun Zhang · Yiu-ming 
 
 <p>
   <img src="https://img.shields.io/badge/BIBM-Accepted-2563eb" alt="Accepted at BIBM">
+  <a href="https://arxiv.org/abs/2611.07865"><img src="https://img.shields.io/badge/arXiv-2611.07865-b31b1b" alt="arXiv 2611.07865"></a>
   <img src="https://img.shields.io/badge/Framework-PyTorch-ee4c2c?logo=pytorch&amp;logoColor=white" alt="PyTorch implementation">
   <img src="https://img.shields.io/badge/nnU--Net-2.4.1-0f766e" alt="Based on nnU-Net 2.4.1">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-green" alt="Apache-2.0 license"></a>
