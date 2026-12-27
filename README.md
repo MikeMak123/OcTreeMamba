@@ -3,14 +3,14 @@
 <h1>OcTreeMamba</h1>
 <h3>Topology-Aware Mamba for 3D Medical Segmentation<br>via Octree Sparsification</h3>
 
-<p><strong>Official implementation · Accepted at IEEE BIBM</strong></p>
+<p><strong>Official implementation · IEEE BIBM 2026</strong></p>
 
 <p>
-Kaixiang Mai · Jiaqi Yu · Yuzhu Ji · Yiqun Zhang · Haijun Zhang · Yiu-ming Cheung
+Kaixiang Mai · Jiaqi Yu · Yuzhu Ji · Yiqun Zhang · Zhijie Wang · Haijun Zhang · Yiu-ming Cheung
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/BIBM-Accepted-2563eb" alt="Accepted at BIBM">
+  <a href="https://www3.cs.stonybrook.edu/~bibm2026/BIBM2026_Accepted_Papers.html"><img src="https://img.shields.io/badge/IEEE_BIBM-2026-2563eb" alt="IEEE BIBM 2026"></a>
   <a href="https://arxiv.org/abs/2611.07865"><img src="https://img.shields.io/badge/arXiv-2611.07865-b31b1b" alt="arXiv 2611.07865"></a>
   <img src="https://img.shields.io/badge/Framework-PyTorch-ee4c2c?logo=pytorch&amp;logoColor=white" alt="PyTorch implementation">
   <img src="https://img.shields.io/badge/nnU--Net-2.4.1-0f766e" alt="Based on nnU-Net 2.4.1">
@@ -180,13 +180,15 @@ nnUNet/nnunetv2/octree_extensions/
 
 ## Citation
 
-If you use OcTreeMamba in your research, please cite the accepted manuscript:
+If you use OcTreeMamba in your research, please cite our [IEEE BIBM 2026 paper](https://arxiv.org/abs/2611.07865).
 
 ```bibtex
-@misc{mai_octreemamba,
-  title  = {OcTreeMamba: Topology-Aware Mamba for 3D Medical Segmentation via Octree Sparsification},
-  author = {Mai, Kaixiang and Yu, Jiaqi and Ji, Yuzhu and Zhang, Yiqun and Zhang, Haijun and Cheung, Yiu-ming},
-  note   = {Accepted at IEEE BIBM}
+@inproceedings{mai2026octreemamba,
+  author    = {Mai, Kaixiang and Yu, Jiaqi and Ji, Yuzhu and Zhang, Yiqun and Wang, Zhijie and Zhang, Haijun and Cheung, Yiu-ming},
+  title     = {{OcTreeMamba}: Topology-Aware {Mamba} for {3D} Medical Segmentation via Octree Sparsification},
+  booktitle = {2026 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)},
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2611.07865}
 }
 ```
 
