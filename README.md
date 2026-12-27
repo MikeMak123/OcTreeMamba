@@ -173,7 +173,7 @@ nnUNet/nnunetv2/octree_extensions/
 
 | Resource | Description |
 | :--- | :--- |
-| [Extension guide](nnUNet/nnunetv2/octree_extensions/README.md) | Model configurations and checkpoint compatibility |
+| [Extension guide](nnUNet/nnunetv2/octree_extensions/README.md) | Model configurations |
 | [Dataset format](nnUNet/documentation/dataset_format.md) | Organizing input images and segmentation labels |
 | [Path setup](nnUNet/documentation/setting_up_paths.md) | Configuring data, preprocessing, and result directories |
 | [nnU-Net documentation](nnUNet/readme.md) | Documentation for the bundled base framework |

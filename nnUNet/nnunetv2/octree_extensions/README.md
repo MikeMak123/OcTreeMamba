@@ -14,7 +14,3 @@ The primary models are `Learnable_Octree_bottleneck_2x` and `Learnable_octree_2x
 | `OcTreeMamba_Enc` | `3d_fullres_learnable_octree_2x` | All encoder stages |
 
 Both configurations use `nnUNetTrainerLearnableOctree` and the gated Tree-SSM with learned structure pruning.
-
-## Checkpoint compatibility
-
-Network and trainer class names are preserved. The encoder retains `conv1`, `norm1`, `conv2`, and `norm2` parameter entries for compatibility with existing checkpoint weights and optimizer parameter groups. These layers are not evaluated by the current forward path; feature extraction uses `sparse_projection` and `final_downsample`.
